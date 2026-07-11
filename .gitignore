@@ -1,0 +1,16 @@
+# compiled output
+test_allocator
+test_allocator.exe
+*.o
+*.obj
+
+# editor/IDE stuff
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
